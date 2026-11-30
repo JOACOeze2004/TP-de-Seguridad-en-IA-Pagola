@@ -10,14 +10,25 @@ Basado en el chatbot de ejemplo del profesor *Hugo Pagola* (LangChain + Streamli
 
 ### Inicio rápido
 
-Con Python 3 y [Ollama](https://ollama.com) instalados, parados en la raíz del repo:
+Parados en la raíz del repo:
 
 ```
-./iniciar.sh          # Linux / Mac
-iniciar.bat           # Windows (doble clic o desde la terminal)
-```
+    chmod +x iniciar.sh run_all.sh     # una sola vez (da permiso de ejecución)
+    ./iniciar.sh
 
-Crea el entorno virtual, instala las dependencias, levanta Ollama, baja el modelo si falta y abre ShopBot en http://localhost:8501. Si `iniciar.sh` no tiene permiso de ejecución: `bash iniciar.sh`. Los pasos manuales de abajo siguen valiendo si preferís hacerlo a mano.
+    # Windows (doble clic o desde la terminal)
+    iniciar.bat
+```
+Si faltan Python 3 u Ollama, el script ofrece instalarlos (pide confirmación; en Linux
+usa sudo). Después crea el entorno virtual, instala las dependencias, baja el modelo,
+lo carga en memoria y abre ShopBot en http://localhost:8501.
+
+- Si preferís no dar permisos, `bash iniciar.sh` hace lo mismo.
+- En Windows, si el script instala Python u Ollama, hay que cerrar la ventana y
+  volver a abrir `iniciar.bat` para que el sistema los detecte.
+- Los pasos manuales de abajo sirven si la instalación automática falla.
+
+### Instalación a mano
 
 ### 1. Instalar Ollama
 
